@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = "I am at 1%, so I saved my last light for this: your charger is still in the taxi."
+ENTRY = "I'm at 1% and chose this over the map: your charger is in my coat, my coat is in the taxi."
 
 for folder in (Path("/output"), Path("output")):
     try:
